@@ -1,0 +1,122 @@
+# NMAP LOCAL NETWORK SCAN RESULTS
+
+## Scan 1 – Terminal Nmap Scan
+
+**Date:** 13 December 2026  
+**Time:** 15:37  
+**Tool:** Nmap 7.993  
+**Scan Type:** TCP SYN Scan (`-sS`)  
+**Host Discovery:** ARP Ping Scan  
+**Target Network:** REDACTED  
+**Ports Scanned:** Default 1,000 TCP ports per host
+
+### Scan Summary
+
+- Total IP addresses scanned: 256
+- Hosts found active: 5
+- Scan duration: 10.38 seconds
+
+### Host and Port Results
+
+**Device-1 – Possible Router/Gateway**
+
+- MAC vendor: Servercom India
+- Open TCP ports:
+  - 53 – DNS
+  - 80 – HTTP
+  - 443 – HTTPS
+  - 7443 – OracleAS HTTPS
+  - 8080 – HTTP Proxy
+  - 8443 – HTTPS Alternative
+- Additional observations: Some ports were closed or filtered.
+- Device identification is a working hypothesis, not confirmed.
+
+**Device-2 – Unknown Device**
+
+- MAC vendor: Unknown
+- Port 7: Filtered
+- No confirmed open TCP ports in the scan.
+
+**Device-3 – Personal Laptop**
+
+- Open TCP ports:
+  - 135 – MSRPC
+  - 139 – NetBIOS Session Service
+  - 445 – Microsoft-DS / SMB
+  - 3306 – MySQL
+- These services should be reviewed to ensure they are required and properly restricted.
+
+**Device-4 – Unknown Device**
+
+- MAC vendor: Aditya Infotech
+- Open TCP ports:
+  - 80 – HTTP
+  - 554 – RTSP
+- RTSP may be associated with camera or media-streaming devices, but the device identity was not confirmed.
+
+**Device-5 – Unknown Device**
+
+- MAC vendor: Earda Technologies
+- Open TCP ports:
+  - 2869 – ICSA / UPnP-related service label
+  - 8008 – HTTP
+  - 8009 – AJP13
+  - 8443 – HTTPS Alternative
+  - 9080 – GLRPC service label
+- The actual applications and device identity were not confirmed.
+
+---
+
+## Scan 2 – Zenmap Scan
+
+**Date:** 13 December 2026  
+**Time:** 14:32  
+**Tool:** Zenmap  
+**Scan Type:** TCP SYN Scan  
+**Target Network:** REDACTED
+
+### Scan Summary
+
+- Total IP addresses scanned: 256
+- Hosts found active: 6
+- Scan duration: 11.09 seconds
+
+### Observations
+
+**Device-3 – Personal Laptop**
+
+The earlier scan displayed these open ports:
+
+- 135 – MSRPC
+- 139 – NetBIOS Session Service
+- 445 – Microsoft-DS / SMB
+- 3306 – MySQL
+- 5800 – VNC HTTP
+- 5900 – VNC
+
+**Device-4 – Unknown Device**
+
+- 80 – HTTP
+- 554 – RTSP
+
+**Device-5 – Unknown Device**
+
+- 2869 – ICSA / UPnP-related service label
+- 8008 – HTTP
+- 8009 – AJP13
+- 8443 – HTTPS Alternative
+- 9080 – GLRPC service label
+
+The earlier scan also displayed additional active hosts that were not present in the later scan.
+
+---
+
+## Important Notes
+
+1. The two scans were performed at different times. Their results are reported separately.
+2. A filtered port does not confirm that a service is open.
+3. Nmap's service names are initial identifications based on port numbers. They do not confirm the exact application or version.
+4. Device identities are tentative unless independently verified.
+5. The scans covered TCP ports. UDP services were not assessed.
+6. No vulnerability exploitation or penetration testing was performed.
+7. IP addresses, MAC addresses, reverse DNS names, and network identifiers have been redacted for privacy.
